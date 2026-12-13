@@ -175,7 +175,7 @@
   }
 
   /* ══════════════════════════ COUNTDOWN ══════════════════════════ */
-  const WEDDING_DATE = new Date("2026-12-12T18:30:00+05:30"); // 12 Dec 2026, 6:30 PM IST
+  const WEDDING_DATE = new Date("2027-03-14T18:30:00+05:30"); // 14 Mar 2027, 6:30 PM IST
 
   function initCountdown() {
     if (!countdownEl) return;
@@ -343,10 +343,10 @@
         "CALSCALE:GREGORIAN",
         "METHOD:PUBLISH",
         "BEGIN:VEVENT",
-        "UID:manish-weds-eshika-20261212@wedding.local",
+        "UID:manish-weds-eshika-20270314@wedding.local",
         "DTSTAMP:20260101T000000Z",
-        "DTSTART:20261212T130000Z",
-        "DTEND:20261212T180000Z",
+        "DTSTART:20270314T130000Z",
+        "DTEND:20270314T180000Z",
         "SUMMARY:Manish weds Eshika — Wedding",
         "LOCATION:The Olive Grove Lawns, Amer Road, Jaipur, Rajasthan 302002",
         "DESCRIPTION:Join us for the wedding of Manish and Eshika. Muhurat at 8:15 PM. Dress code: traditional formal.",
