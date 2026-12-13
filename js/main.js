@@ -491,6 +491,26 @@
     setActive(0);
   }
 
+  /* ──────────────────── IMAGE DOWNLOAD GUARD ──────────────────── */
+  function initImageGuard() {
+    $$("img").forEach((img) => img.setAttribute("draggable", "false"));
+
+    // No right-click / long-press "Save image as…" on photos or icons.
+    document.addEventListener("contextmenu", (event) => {
+      if (event.target instanceof Element && event.target.closest("img")) {
+        event.preventDefault();
+        showToast("This image is protected — thank you for celebrating with us.");
+      }
+    });
+
+    // No click-drag of images into the desktop or a new tab.
+    document.addEventListener("dragstart", (event) => {
+      if (event.target instanceof Element && event.target.tagName === "IMG") {
+        event.preventDefault();
+      }
+    });
+  }
+
   /* ═════════════════════════ INITIALISE ═════════════════════════ */
   function init() {
     if (site && !document.body.classList.contains("is-open")) {
@@ -506,6 +526,7 @@
     initCopyAddress();
     initEventsCarousel();
     initPetals();
+    initImageGuard();
 
     // Add smooth in-page focus targets for the title.
     if (heroTitle) heroTitle.setAttribute("tabindex", "-1");
