@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Mehndi illustration of a henna-decorated hand with bangles">
+  <title>Mehndi</title>
+  <defs>
+    <linearGradient id="mSkin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DCAB81"/>
+      <stop offset=".6" stop-color="#CE9669"/>
+      <stop offset="1" stop-color="#BA7C50"/>
+    </linearGradient>
+    <linearGradient id="mGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E8CA8D"/>
+      <stop offset=".5" stop-color="#C7A15B"/>
+      <stop offset="1" stop-color="#9A7335"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="120" cy="218" rx="62" ry="8" fill="#3F4A2E" opacity=".12"/>
+
+  <!-- decorative sprigs -->
+  <g fill="none" stroke="#6D7A4C" stroke-width="1.8" stroke-linecap="round">
+    <path d="M42 196 C28 174 30 142 48 118"/>
+    <path d="M198 196 C212 174 210 142 192 118"/>
+  </g>
+  <g fill="#8FA067" stroke="#5C6B3E" stroke-width="1.2">
+    <path d="M48 132 C32 126 24 110 28 96 C44 102 52 118 48 132Z"/>
+    <path d="M38 158 C24 150 20 134 26 120 C40 130 44 146 38 158Z"/>
+    <path d="M192 132 C208 126 216 110 212 96 C196 102 188 118 192 132Z"/>
+    <path d="M202 158 C216 150 220 134 214 120 C200 130 196 146 202 158Z"/>
+  </g>
+  <g fill="#C7A15B">
+    <circle cx="30" cy="86" r="2.2"/>
+    <circle cx="210" cy="86" r="2.2"/>
+    <circle cx="60" cy="206" r="1.8"/>
+    <circle cx="182" cy="206" r="1.8"/>
+  </g>
+
+  <!-- wrist -->
+  <path d="M94 184 C102 198 108 210 110 224 L160 224 C160 210 164 198 170 186 C152 198 112 198 94 184 Z" fill="url(#mSkin)"/>
+
+  <!-- fingers -->
+  <g fill="url(#mSkin)">
+    <rect x="76" y="46" width="18" height="78" rx="9" transform="rotate(-4 85 112)"/>
+    <rect x="98" y="36" width="19" height="86" rx="9.5" transform="rotate(-1 107 112)"/>
+    <rect x="119" y="46" width="18" height="78" rx="9" transform="rotate(3 128 112)"/>
+    <rect x="139" y="66" width="15" height="60" rx="7.5" transform="rotate(7 146 116)"/>
+  </g>
+
+  <!-- palm -->
+  <path d="M72 112 C70 146 76 170 92 184 C108 198 138 198 156 184 C172 172 176 146 172 114 C150 124 96 124 72 112 Z" fill="url(#mSkin)"/>
+  <!-- thumb -->
+  <path d="M70 146 C56 140 46 128 44 114 C42 103 48 96 56 98 C64 100 68 108 70 116 C75 121 80 130 83 136 Z" fill="url(#mSkin)"/>
+
+  <!-- bangles -->
+  <path d="M99 199 C116 206 145 204 161 194" fill="none" stroke="url(#mGold)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M103 210 C119 216 145 214 159 205" fill="none" stroke="#F3E7C8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M108 219 C122 224 142 223 154 216" fill="none" stroke="url(#mGold)" stroke-width="4.5" stroke-linecap="round"/>
+  <g fill="#F8EFD6">
+    <circle cx="108" cy="199" r="1.8"/>
+    <circle cx="124" cy="203" r="1.8"/>
+    <circle cx="140" cy="202" r="1.8"/>
+    <circle cx="156" cy="197" r="1.8"/>
+    <circle cx="114" cy="210" r="1.6"/>
+    <circle cx="132" cy="213" r="1.6"/>
+    <circle cx="150" cy="209" r="1.6"/>
+  </g>
+
+  <!-- henna work -->
+  <g fill="none" stroke="#6B4630" stroke-width="1.5" stroke-linecap="round" opacity=".9">
+    <circle cx="121" cy="150" r="23" stroke-dasharray="2 4"/>
+    <circle cx="121" cy="150" r="13"/>
+    <g stroke-width="1.2">
+      <path d="M121 127 C125 134 125 139 121 143 C117 139 117 134 121 127Z"/>
+      <path d="M143 145 C136 148 131 150 127 150 C131 154 136 154 143 150Z"/>
+      <path d="M121 173 C117 166 117 161 121 157 C125 161 125 166 121 173Z"/>
+      <path d="M99 145 C106 148 111 150 115 150 C111 154 106 154 99 150Z"/>
+      <path d="M137 134 C132 139 129 142 127 146 C132 147 136 144 140 138Z"/>
+      <path d="M105 134 C110 139 113 142 115 146 C110 147 106 144 102 138Z"/>
+      <path d="M137 166 C132 161 129 158 127 154 C132 153 136 156 140 162Z"/>
+      <path d="M105 166 C110 161 113 158 115 154 C110 153 106 156 102 162Z"/>
+    </g>
+    <circle cx="121" cy="150" r="3" fill="#6B4630"/>
+    <circle cx="121" cy="150" r="7" opacity=".7"/>
+    <path d="M88 168 C94 176 104 183 116 187" stroke-width="1.2"/>
+    <path d="M154 168 C148 176 138 183 126 187" stroke-width="1.2"/>
+    <path d="M86 158 C92 154 98 152 104 152"/>
+    <path d="M156 158 C150 154 144 152 138 152"/>
+    <path d="M98 196 C108 190 116 186 121 180" stroke-width="1"/>
+    <path d="M144 196 C134 190 126 186 121 180" stroke-width="1"/>
+    <path d="M93 122 C101 118 110 117 118 119" stroke-width="1"/>
+    <path d="M149 122 C141 118 132 117 124 119" stroke-width="1"/>
+    <g fill="#6B4630" stroke="none" opacity=".85">
+      <circle cx="80" cy="120" r="1.6"/>
+      <circle cx="162" cy="120" r="1.6"/>
+      <circle cx="76" cy="132" r="1.3"/>
+      <circle cx="166" cy="132" r="1.3"/>
+      <circle cx="86" cy="186" r="1.3"/>
+      <circle cx="156" cy="186" r="1.3"/>
+      <circle cx="121" cy="202" r="1.5"/>
+    </g>
+    <!-- fingertip paisleys -->
+    <path d="M82 62 C76 68 76 78 82 83 C88 78 88 68 82 62 C80 70 81 76 86 78" stroke-width="1.1"/>
+    <path d="M105 52 C99 58 99 68 105 73 C111 68 111 58 105 52 C103 60 104 66 109 68" stroke-width="1.1"/>
+    <path d="M128 62 C122 68 122 78 128 83 C134 78 134 68 128 62 C126 70 127 76 132 78" stroke-width="1.1"/>
+    <path d="M147 80 C142 84 142 92 147 96 C152 92 152 84 147 80 C145 86 146 90 150 92" stroke-width="1"/>
+    <path d="M78 106 C83 100 90 98 96 100" stroke-width="1.1"/>
+    <path d="M101 104 C107 98 114 97 120 100" stroke-width="1.1"/>
+    <path d="M124 104 C130 98 137 98 143 102" stroke-width="1.1"/>
+    <path d="M144 110 C149 106 154 106 158 108" stroke-width="1.1"/>
+  </g>
+  <g fill="#6B4630" opacity=".85">
+    <circle cx="82" cy="48" r="1.5"/>
+    <circle cx="105" cy="39" r="1.5"/>
+    <circle cx="128" cy="49" r="1.5"/>
+    <circle cx="147" cy="69" r="1.4"/>
+  </g>
+
+  <!-- sparkle accents -->
+  <g fill="none" stroke="#C7A15B" stroke-width="1.4" stroke-linecap="round" opacity=".9">
+    <path d="M196 72 L196 84 M190 78 L202 78"/>
+    <path d="M44 82 L44 92 M39 87 L49 87"/>
+    <path d="M188 170 L188 178 M184 174 L192 174"/>
+  </g>
+</svg>

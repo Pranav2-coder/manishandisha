@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img" aria-label="Illustrated map of Jaipur showing the wedding venue">
+  <title>Venue map</title>
+  <defs>
+    <linearGradient id="mapbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F3E6"/>
+      <stop offset="1" stop-color="#EDE7D4"/>
+    </linearGradient>
+    <filter id="pinShadow" x="-80%" y="-40%" width="260%" height="220%">
+      <feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#3F4A2E" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <rect width="640" height="460" fill="url(#mapbg)"/>
+  <g fill="#DCE0C9">
+    <rect x="28" y="30" width="140" height="96" rx="9"/>
+    <rect x="206" y="18" width="170" height="70" rx="9"/>
+    <rect x="470" y="36" width="140" height="120" rx="9"/>
+    <rect x="26" y="338" width="120" height="92" rx="9"/>
+    <rect x="164" y="356" width="150" height="80" rx="9"/>
+    <rect x="506" y="330" width="110" height="100" rx="9"/>
+    <rect x="430" y="212" width="86" height="66" rx="8"/>
+  </g>
+  <g fill="#C9D2AE" opacity=".85">
+    <rect x="52" y="52" width="88" height="52" rx="6"/>
+    <rect x="228" y="38" width="122" height="34" rx="6"/>
+    <rect x="494" y="58" width="92" height="36" rx="6"/>
+    <rect x="188" y="378" width="102" height="38" rx="6"/>
+    <rect x="526" y="352" width="70" height="56" rx="6"/>
+  </g>
+  <g stroke="#D6CDB5" stroke-width="2" fill="none">
+    <path d="M0 158 C 90 154 150 176 210 168 C 286 158 340 120 420 128 C 500 136 560 168 640 156"/>
+    <path d="M0 300 C 92 292 150 316 226 310 C 316 302 382 264 456 272 C 532 280 580 306 640 300"/>
+    <path d="M190 0 C 184 70 204 110 196 170 C 188 232 152 280 160 344 C 166 392 190 420 192 460"/>
+    <path d="M426 0 C 420 62 444 104 438 162 C 432 222 472 258 468 320 C 464 380 440 414 444 460"/>
+    <path d="M0 396 C 80 390 150 414 224 408 C 306 402 360 432 440 426 C 520 420 570 400 640 408" opacity=".6"/>
+  </g>
+  <g fill="#F8F4E8" stroke="#DCD3BC" stroke-width="1.4">
+    <path d="M190 0 L206 0 C 200 70 220 110 212 170 C 204 232 168 280 176 344 C 182 392 206 420 208 460 L192 460 C 190 420 166 392 160 344 C 152 280 188 232 196 170 C 204 110 184 70 190 0Z"/>
+    <path d="M426 0 L440 0 C 434 62 458 104 452 162 C 446 222 486 258 482 320 C 478 380 454 414 458 460 L444 460 C 440 414 464 380 468 320 C 472 258 432 222 438 162 C 444 104 420 62 426 0Z"/>
+    <path d="M0 152 C 90 148 150 170 210 162 L 210 174 C 150 182 90 160 0 164Z"/>
+    <path d="M0 294 C 92 286 150 310 226 304 L 226 316 C 150 322 92 298 0 306Z"/>
+  </g>
+  <g fill="#B7C295" opacity=".55">
+    <circle cx="300" cy="222" r="34"/>
+    <circle cx="348" cy="240" r="22"/>
+    <circle cx="272" cy="250" r="18"/>
+    <circle cx="88" cy="256" r="20"/>
+    <circle cx="556" cy="262" r="26"/>
+  </g>
+  <path d="M96 452 C 138 404 190 390 236 352 C 282 314 296 278 348 252 C 384 234 412 224 450 222" fill="none" stroke="#6D7A4C" stroke-width="3" stroke-dasharray="3 10" stroke-linecap="round" opacity=".85"/>
+  <g filter="url(#pinShadow)">
+    <path d="M450 158 C 450 140 465 126 483 126 C 501 126 516 140 516 158 C 516 184 483 218 483 218 C 483 218 450 184 450 158Z" fill="#6D7A4C" stroke="#3F4A2E" stroke-width="2"/>
+    <circle cx="483" cy="157" r="12" fill="#F7F3E6"/>
+    <circle cx="483" cy="157" r="5" fill="#C7A464"/>
+  </g>
+  <circle cx="483" cy="157" r="42" fill="none" stroke="#6D7A4C" stroke-width="1.2" stroke-dasharray="2 6" opacity=".55"/>
+  <g font-family="Georgia, serif" fill="#6D7A4C" font-size="9" letter-spacing="2" opacity=".85">
+    <text x="286" y="118" transform="rotate(-12 286 118)">AMER ROAD</text>
+    <text x="64" y="196" transform="rotate(-4 64 196)">CIVIL LINES</text>
+    <text x="480" y="278" opacity=".9">OLIVE GROVE</text>
+    <text x="62" y="330" font-size="8">JAL MAHAL</text>
+  </g>
+  <g transform="translate(584 56)" fill="none" stroke="#8E8A6E" stroke-width="1.1">
+    <circle r="17" opacity=".55"/>
+    <path d="M0 -12 L 4 0 L 0 12 L -4 0Z" fill="#8E8A6E" fill-opacity=".5"/>
+    <text x="0" y="-23" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#8E8A6E" stroke="none">N</text>
+  </g>
+  <g font-family="Georgia, serif" fill="#3F4A2E" font-size="11" letter-spacing="1.5">
+    <text x="28" y="442" opacity=".55">JAIPUR · RAJASTHAN</text>
+  </g>
+</svg>
