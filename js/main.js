@@ -491,6 +491,50 @@
     setActive(0);
   }
 
+  /* ───────────────────── EVENT CARD DETAILS ───────────────────── */
+  function initEventCards() {
+    const cards = $$(".event-card");
+    if (!cards.length) return;
+
+    cards.forEach((card) => {
+      const hint = $(".event-card__hint-text", card);
+      const setOpen = (open) => {
+        card.classList.toggle("is-open", open);
+        card.setAttribute("aria-expanded", String(open));
+        if (hint) hint.textContent = open ? "Hide details" : "Tap for details";
+      };
+
+      let pointerStartX = 0;
+      let pointerStartY = 0;
+      let pointerMoved = false;
+
+      card.addEventListener("pointerdown", (event) => {
+        pointerStartX = event.clientX;
+        pointerStartY = event.clientY;
+        pointerMoved = false;
+      });
+      card.addEventListener("pointermove", (event) => {
+        if (pointerMoved) return;
+        const dx = Math.abs(event.clientX - pointerStartX);
+        const dy = Math.abs(event.clientY - pointerStartY);
+        if (dx > 8 || dy > 8) pointerMoved = true;
+      });
+
+      card.addEventListener("click", (event) => {
+        if (pointerMoved) return;
+        if (event.target instanceof Element && event.target.closest("a, button:not(.event-card)")) return;
+        setOpen(!card.classList.contains("is-open"));
+      });
+
+      card.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          setOpen(!card.classList.contains("is-open"));
+        }
+      });
+    });
+  }
+
   /* ──────────────────── IMAGE DOWNLOAD GUARD ──────────────────── */
   function initImageGuard() {
     $$("img").forEach((img) => img.setAttribute("draggable", "false"));
@@ -525,6 +569,7 @@
     initCalendar();
     initCopyAddress();
     initEventsCarousel();
+    initEventCards();
     initPetals();
     initImageGuard();
 
