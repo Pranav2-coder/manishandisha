@@ -1355,7 +1355,8 @@ body.is-open .hero__actions { opacity: 1; transform: none; transition-delay: 1.9
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: minmax(280px, .9fr) minmax(320px, 1.1fr);
+  grid-template-columns: 1fr;
+  justify-items: center;
   gap: clamp(42px, 7vw, 100px);
   align-items: center;
 }
@@ -2400,7 +2401,6 @@ body.is-open .music-toggle {
   }
   .story__grid { gap: 46px; }
   .story__card { max-width: 370px; }
-  .story__copy { max-width: 620px; margin-inline: auto; }
   .venue__copy { max-width: 620px; }
   .rsvp__intro { max-width: 620px; }
   .rsvp__form { max-width: 620px; width: 100%; margin-inline: auto; }
