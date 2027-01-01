@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════════
-   MANISH & ESHIKA — wedding invitation
+   RAGHAV & PRIYA — wedding invitation
  * Door reveal, ambient music, countdown, save-the-date, map, reveals
    ═══════════════════════════════════════════════════════════════════ */
 (() => {
@@ -339,21 +339,21 @@
       const lines = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
-        "PRODID:-//Manish weds Eshika//Wedding Invitation//EN",
+        "PRODID:-//Raghav weds Priya//Wedding Invitation//EN",
         "CALSCALE:GREGORIAN",
         "METHOD:PUBLISH",
         "BEGIN:VEVENT",
-        "UID:manish-weds-eshika-20270314@wedding.local",
+        "UID:raghav-weds-priya-20270314@wedding.local",
         "DTSTAMP:20260101T000000Z",
         "DTSTART:20270314T130000Z",
         "DTEND:20270314T180000Z",
-        "SUMMARY:Manish weds Eshika — Wedding",
+        "SUMMARY:Raghav weds Priya — Wedding",
         "LOCATION:The Olive Grove Lawns, Amer Road, Jaipur, Rajasthan 302002",
-        "DESCRIPTION:Join us for the wedding of Manish and Eshika. Muhurat at 8:15 PM. Dress code: traditional formal.",
+        "DESCRIPTION:Join us for the wedding of Raghav and Priya. Muhurat at 8:15 PM. Dress code: traditional formal.",
         "BEGIN:VALARM",
         "TRIGGER:-P1D",
         "ACTION:DISPLAY",
-        "DESCRIPTION:Manish weds Eshika tomorrow",
+        "DESCRIPTION:Raghav weds Priya tomorrow",
         "END:VALARM",
         "END:VEVENT",
         "END:VCALENDAR"
@@ -363,7 +363,7 @@
         const url = URL.createObjectURL(blob);
         const link = document.createElement("a");
         link.href = url;
-        link.download = "Manish-weds-Eshika.ics";
+        link.download = "Raghav-weds-Priya.ics";
         document.body.appendChild(link);
         link.click();
         link.remove();
@@ -491,49 +491,6 @@
     setActive(0);
   }
 
-  /* ───────────────────── EVENT CARD DETAILS ───────────────────── */
-  function initEventCards() {
-    const cards = $$(".event-card");
-    if (!cards.length) return;
-
-    cards.forEach((card) => {
-      const hint = $(".event-card__hint-text", card);
-      const setOpen = (open) => {
-        card.classList.toggle("is-open", open);
-        card.setAttribute("aria-expanded", String(open));
-        if (hint) hint.textContent = open ? "Hide details" : "Tap for details";
-      };
-
-      let pointerStartX = 0;
-      let pointerStartY = 0;
-      let pointerMoved = false;
-
-      card.addEventListener("pointerdown", (event) => {
-        pointerStartX = event.clientX;
-        pointerStartY = event.clientY;
-        pointerMoved = false;
-      });
-      card.addEventListener("pointermove", (event) => {
-        if (pointerMoved) return;
-        const dx = Math.abs(event.clientX - pointerStartX);
-        const dy = Math.abs(event.clientY - pointerStartY);
-        if (dx > 8 || dy > 8) pointerMoved = true;
-      });
-
-      card.addEventListener("click", (event) => {
-        if (pointerMoved) return;
-        if (event.target instanceof Element && event.target.closest("a, button:not(.event-card)")) return;
-        setOpen(!card.classList.contains("is-open"));
-      });
-
-      card.addEventListener("keydown", (event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          setOpen(!card.classList.contains("is-open"));
-        }
-      });
-    });
-  }
 
   /* ──────────────────── IMAGE DOWNLOAD GUARD ──────────────────── */
   function initImageGuard() {
@@ -569,7 +526,6 @@
     initCalendar();
     initCopyAddress();
     initEventsCarousel();
-    initEventCards();
     initPetals();
     initImageGuard();
 

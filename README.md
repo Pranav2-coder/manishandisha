@@ -1,4 +1,4 @@
-# Manish & Eshika — Wedding Invitation
+# Raghav & Priya — Wedding Invitation
 
 A single-page wedding invitation built with hand-drawn SVG art in an olive, ivory and gold rangoli theme.
 
